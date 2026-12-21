@@ -1,0 +1,21 @@
+{
+  "name": "Bella Casa",
+  "address": "12 Main Boulevard, Lahore",
+  "phone": "+92 300 1234567",
+  "menu": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "image": "/data/images/pizza.JPG",
+      "model": "/data/models/pizza.glb",
+      "modelIos": "/data/models/pizza.usdz"
+    },
+    {
+      "id": 2,
+      "name": "Classic Burger",
+      "image": "/data/images/burger.JPG",
+      "model": "/data/models/burger.glb",
+      "modelIos": "/data/models/burger.usdz"
+    }
+  ]
+}
