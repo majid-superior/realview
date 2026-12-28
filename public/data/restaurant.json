@@ -1,21 +1,63 @@
 {
-  "name": "Bella Casa",
-  "address": "12 Main Boulevard, Lahore",
-  "phone": "+92 300 1234567",
+  "name": "Tehzeeb Bakers",
+  "address": "Islamabad Pakistan",
+  "phone": "051-111-11-2253",
   "menu": [
     {
       "id": 1,
-      "name": "Margherita Pizza",
-      "image": "/data/images/pizza.JPG",
-      "model": "/data/models/pizza.glb",
-      "modelIos": "/data/models/pizza.usdz"
+      "name": "Chocolate Mousse Cake",
+      "image": "/data/images/Chocolate Mousse Cake_4k.jpg",
+      "model": "/data/models/Chocolate Mousse Cake 3D Model.glb",
+      "modelIos": "/data/models/Chocolate Mousse Cake 3D Model.usdz"
     },
     {
       "id": 2,
-      "name": "Classic Burger",
-      "image": "/data/images/burger.JPG",
-      "model": "/data/models/burger.glb",
-      "modelIos": "/data/models/burger.usdz"
+      "name": "Dream Chocolate Cake",
+      "image": "/data/images/Dream Chocolate Cake_4k.jpg",
+      "model": "/data/models/Dream Chocolate Cake 3D Model.glb",
+      "modelIos": "/data/models/Dream Chocolate Cake 3D Model.usdz"
+    },
+    {
+      "id": 3,
+      "name": "Java Mousse Cake",
+      "image": "/data/images/Java Mousse Cake_4k.jpg",
+      "model": "/data/models/Java Mousse Cake 3D Model.glb",
+      "modelIos": "/data/models/Java Mousse Cake 3D Model.usdz"
+    },
+    {
+      "id": 4,
+      "name": "Death by Chocolate Cake",
+      "image": "/data/images/Death by Chocolate Cake_4k.jpg",
+      "model": "/data/models/Death by Chocolate Cake 3D Model.glb",
+      "modelIos": "/data/models/Death by Chocolate Cake 3D Model.usdz"
+    },
+    {
+      "id": 5,
+      "name": "Chocolate Coconut Donut",
+      "image": "/data/images/Chocolate Coconut Donut_4k.jpg",
+      "model": "/data/models/Chocolate Coconut Donut 3D Model.glb",
+      "modelIos": "/data/models/Chocolate Coconut Donut 3D Model.usdz"
+    },
+    {
+      "id": 6,
+      "name": "Chocolate Sprinkle Donut",
+      "image": "/data/images/Chocolate Sprinkle Donut_4k.jpg",
+      "model": "/data/models/Chocolate Sprinkle Donut 3D Model.glb",
+      "modelIos": "/data/models/Chocolate Sprinkle Donut 3D Model.usdz"
+    },
+    {
+      "id": 7,
+      "name": "Nutella Hazelnut Donut",
+      "image": "/data/images/Nutella Hazelnut Donut_4k.jpg",
+      "model": "/data/models/Nutella Hazelnut Donut 3D Model.glb",
+      "modelIos": "/data/models/Nutella Hazelnut Donut 3D Model.usdz"
+    },
+    {
+      "id": 8,
+      "name": "White Smiley Donut",
+      "image": "/data/images/White Smiley Donut_4k.jpg",
+      "model": "/data/models/White Smiley Donut 3D Model.glb",
+      "modelIos": "/data/models/White Smiley Donut 3D Model.usdz"
     }
   ]
 }

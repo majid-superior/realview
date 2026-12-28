@@ -4,7 +4,7 @@ export default function MenuTable({ items }) {
   return (
     <div className="overflow-x-auto rounded-xl bg-white shadow">
       <table className="w-full text-left text-sm">
-        <thead className="bg-gray-100 text-gray-700">
+        <thead className="bg-cream-200 text-bronze-700">
           <tr>
             <th className="p-3">#</th>
             <th className="p-3">Name</th>
@@ -27,7 +27,7 @@ export default function MenuTable({ items }) {
               <td className="p-3">
                 <Link
                   to={`/menu/${item.id}`}
-                  className="text-blue-600 underline break-all"
+                  className="text-brand-600 underline break-all"
                 >
                   {item.model}
                 </Link>
